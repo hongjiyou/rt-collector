@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-30 10:01 KST",
- "confirmedMonth": "2026-10",
- "provisionalMonth": "2026-11",
+ "generatedAt": "2026-12-31 09:45 KST",
+ "confirmedMonth": "2026-11",
+ "provisionalMonth": "2026-12",
  "window": [
   "2025-10",
   "2026-12"
  ],
  "peaksSince": "2020-01",
  "peaksThrough": "2025-09",
- "calls": 1600,
+ "calls": 1641,
  "errors": [],
  "errorCount": 0,
  "rentStatus": "ok",
